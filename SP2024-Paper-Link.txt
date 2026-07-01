@@ -1,0 +1,261 @@
+260
+Efficient Zero-Knowledge Arguments For Paillier Cryptosystem	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646829
+Investigating Voter Perceptions of Printed Physical Audit Trails for Online Voting	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646764
+Prune+PlumTree - Finding Eviction Sets at Scale	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646765
+A Systematic Study of Physical Sensor Attack Hardness	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646778
+Chronos: Finding Timeout Bugs in Practical Distributed Systems by Deep-Priority Fuzzing with Transient Delay	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646793
+P4Control: Line-Rate Cross-Host Attack Prevention via In-Network Information Flow Control Enabled by Programmable Switches and eBPF	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646823
+Where Are the Red Lines? Towards Ethical Server-Side Scans in Security and Privacy Research	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646650
+Everything is Good for Something: Counterexample-Guided Directed Fuzzing via Likely Invariant Inference	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646712
+Hyena: Balancing Packing, Reuse, and Rotations for Encrypted Inference	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646772
+DY Fuzzing: Formal Dolev-Yao Models Meet Cryptographic Protocol Fuzz Testing	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646658
+Leaky Address Masking: Exploiting Unmasked Spectre Gadgets with Noncanonical Address Translation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646870
+SyzGen++: Dependency Inference for Augmenting Kernel Driver Fuzzing	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646807
+Parse Me, Baby, One More Time: Bypassing HTML Sanitizer via Parsing Differentials	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646837
+The Dark Side of Scale: Insecurity of Direct-to-Cell Satellite Mega-Constellations	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646850
+The Great Request Robbery: An Empirical Study of Client-side Request Hijacking Vulnerabilities on the Web	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646795
+Pryde: A Modular Generalizable Workflow for Uncovering Evasion Attacks Against Stateful Firewall Deployments	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646874
+Video-Based Cryptanalysis: Extracting Cryptographic Keys from Video Footage of a Device's Power LED Captured By Standard Video Cameras	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646886
+BULKOR: Enabling Bulk Loading for Path ORAM	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646846
+DNSBomb: A New Practical-and-Powerful Pulsing DoS Attack Exploiting DNS Queries-and-Responses	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646654
+GAuV: A Graph-Based Automated Verification Framework for Perfect Semi-Honest Security of Multiparty Computation Protocols	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646862
+Poisoning Web-Scale Training Datasets is Practical	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646610
+Protecting Label Distribution in Cross-Silo Federated Learning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646748
+TCP Spoofing: Reliable Payload Transmission Past the Spoofed TCP Handshake	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646838
+Specular: Towards Secure, Trust-minimized Optimistic Blockchain Execution	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646707
+Breach Extraction Attacks: Exposing and Addressing the Leakage in Second Generation Compromised Credential Checking Services	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646859
+Don't Eject the Impostor: Fast Three-Party Computation With a Known Cheater	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646684
+MPC-in-the-Head Framework without Repetition and its Applications to the Lattice-based Cryptography	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646719
+Who Left the Door Open? Investigating the Causes of Exposed IoT Devices in an Academic Network	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646731
+Optimal Flexible Consensus and its Application to Ethereum	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646887
+FlowMur: A Stealthy and Practical Audio Backdoor Attack with Limited Knowledge	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646645
+MetaFly: Wireless Backhaul Interception via Aerial Wavefront Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646843
+Conning the Crypto Conman: End-to-End Analysis of Cryptocurrency-based Technical Support Scams	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646605
+LABRADOR: Response Guided Directed Fuzzing for Black-box IoT Devices	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646723
+Moderating New Waves of Online Hate with Chain-of-Thought Reasoning in Large Language Models	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646809
+NURGLE: Exacerbating Resource Consumption in Blockchain State Storage via MPT Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646826
+Nebula: A Privacy-First Platform for Data Backhaul	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646834
+Specious Sites: Tracking the Spread and Sway of Spurious News Stories at Scale	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646651
+SrcMarker: Dual-Channel Source Code Watermarking via Scalable Code Transformations	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646683
+DrSec: Flexible Distributed Representations for Efficient Endpoint Security	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646721
+A Representative Study on Human Detection of Artificially Generated Media Across Countries	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646666
+SneakyPrompt: Jailbreaking Text-to-image Generative Models	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646735
+NFCEraser: A Security Threat of NFC Message Modification Caused by Quartz Crystal Oscillator	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646611
+Transferable Multimodal Attack on Vision-Language Pre-training Models	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646738
+Group Oblivious Message Retrieval	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646845
+Scalable Verification of Zero-Knowledge Protocols	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646792
+Nyx: Detecting Exploitable Front-Running Vulnerabilities in Smart Contracts	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646603
+CONJUNCT: Learning Inductive Invariants to Prove Unbounded Instruction Safety Against Microarchitectural Timing Attacks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646711
+Scalable Mixed-Mode MPC	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646728
+SoK: SGX.Fail: How Stuff Gets eXposed	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646750
+SMARTINV: Multimodal Learning for Smart Contract Invariant Inference	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646885
+AVA: Inconspicuous Attribute Variation-based Adversarial Attack bypassing DeepFake Detection	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646754
+Make Revocation Cheaper: Hardware-Based Revocable Attribute-Based Encryption	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646706
+Tabbed Out: Subverting the Android Custom Tab Security Model	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646644
+Thwarting Last-Minute Voter Coercion	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646670
+Threshold ECDSA in Three Rounds	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646783
+More Haste, Less Speed: Cache Related Security Threats in Continuous Integration Services	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646699
+Scores Tell Everything about Bob: Non-adaptive Face Reconstruction on Face Recognition Systems	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646766
+Robust Backdoor Detection for Deep Learning via Topological Evolution Dynamics	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646679
+Securing Graph Neural Networks in MLaaS: A Comprehensive Realisation of Query-based Integrity Verification	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646777
+SoK: Efficient Design and Implementation of Polynomial Hash Functions over Prime Fields	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646805
+Communication-efficient, Fault Tolerant PIR over Erasure Coded Storage	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646602
+Eureka: A General Framework for Black-box Differential Privacy Estimators	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646774
+Understanding the Privacy Practices of Political Campaigns: A Perspective from the 2020 US Election Websites	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646790
+Asterisk: Super-fast MPC with a Friend	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646656
+On SMS Phishing Tactics and Infrastructure	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646609
+Casual Users and Rational Choices within Differential Privacy	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646708
+"Len or index or count, anything but v1": Predicting Variable Names in Decompilation Output with Transfer Learning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646727
+Targeted and Troublesome: Tracking and Advertising on Children's Websites	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646733
+FLASH: A Comprehensive Approach to Intrusion Detection via Provenance Graph Representation Learning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646725
+Undefined-oriented Programming: Detecting and Chaining Prototype Pollution Gadgets in Node.js Template Engines for Malicious Consequences	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646867
+TROJANPUZZLE: Covertly Poisoning Code-Suggestion Models	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646865
+Lower Bounds for Rényi Differential Privacy in a Black-Box Setting	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646782
+Pandora: Principled Symbolic Validation of Intel SGX Enclave Runtimes	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646841
+FLShield: A Validation Based Federated Learning Framework to Defend Against Poisoning Attacks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646613
+PriDe CT: Towards Public Consensus, Private Transactions, and Forward Secrecy in Decentralized Payments	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646828
+A Tale of Two Industroyers: It was the Season of Darkness	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646775
+Understanding and Benchmarking the Commonality of Adversarial Examples	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646761
+From Individual Computation to Allied Optimization: Remodeling Privacy-Preserving Neural Inference with Function Input Tuning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646638
+Holepunch: Fast, Secure File Deletion with Crash Consistency	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646784
+Bounded and Unbiased Composite Differential Privacy	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646730
+Please Tell Me More: Privacy Impact of Explainability through the Lens of Membership Inference Attack	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646875
+Patchy Performance? Uncovering the Vulnerability Management Practices of IoT-Centric Vendors	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646796
+Pudding: Private User Discovery in Anonymity Networks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646816
+More is Merrier: Relax the Non-Collusion Assumption in Multi-Server PIR	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646814
+MEA-Defender: A Robust Watermark against Model Extraction Attack	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646835
+Cohere: Managing Differential Privacy in Large Scale Systems	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646770
+Janus: Safe Biometric Deduplication for Humanitarian Aid Distribution	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646811
+Break the Wall from bottom: Automated Discovery of Protocol-Level Evasion Vulnerabilities in Web Application Firewalls	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646798
+To Auth or Not To Auth? A Comparative Analysis of the Pre- and Post-Login Security Landscape	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646604
+From Principle to Practice: Vertical Data Minimization for Machine Learning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646763
+Can we cast a ballot as intended and be receipt free?	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646657
+Efficient Detection of Java Deserialization Gadget Chains via Bottom-up Gadget Search and Dataflow-aided Payload Construction	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646692
+Rethinking IC Layout Vulnerability: Simulation-Based Hardware Trojan Threat Assessment with High Fidelity	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646854
+BOLT: Privacy-Preserving, Accurate and Efficient Inference for Transformers	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646705
+PromptCARE: Prompt Copyright Protection by Watermark Injection and Verification	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646612
+Distributed & Scalable Oblivious Sorting and Shuffling	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646804
+ODSCAN: Backdoor Scanning for Object Detection Models	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646667
+Poisoned ChatGPT Finds Work for Idle Hands: Exploring Developers' Coding Practices with Insecure Suggestions from Poisoned AI Models	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646888
+DPI: Ensuring Strict Differential Privacy for Infinite Data Streaming	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646789
+SoK: Prudent Evaluation Practices for Fuzzing	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646824
+Secure Ranging with IEEE 802.15.4z HRP UWB	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646848
+Sticky Tags: Efficient and Deterministic Spatial Memory Error Mitigation using Persistent Memory Tags	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646704
+Holistic Concolic Execution for Dynamic Web Applications via Symbolic Interpreter Analysis	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646634
+Practical Attacks against DNS Reputation Systems	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646737
+BAFFLE: Hiding Backdoors in Offline Reinforcement Learning Datasets	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646640
+C-FRAME: Characterizing and measuring in-the-wild CAPTCHA attacks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646606
+A Picture is Worth 500 Labels: A Case Study of Demographic Disparities in Local Machine Learning Models for Instagram and TikTok	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646743
+ERASAN: Efficient Rust Address Sanitizer	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646812
+Understanding Parents' Perceptions and Practices Toward Children's Security and Privacy in Virtual Reality	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646753
+Preserving Node-level Privacy in Graph Neural Networks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646635
+DeepVenom: Persistent DNN Backdoors Exploiting Transient Weight Perturbations in Memories	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646710
+E-Vote Your Conscience: Perceptions of Coercion and Vote Buying, and the Usability of Fake Credentials in Online Voting	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646842
+SoK: Security and Privacy of Blockchain Interoperability	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646648
+Private Analytics via Streaming, Sketching, and Silently Verifiable Proofs	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646802
+Surveilling the Masses with Wi-Fi-Based Positioning Systems	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646810
+SOPHON: Non-Fine-Tunable Learning to Restrain Task Transferability For Pre-trained Models	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646821
+POMABuster: Detecting Price Oracle Manipulation Attacks in Decentralized Finance	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646773
+SoK: Unintended Interactions among Machine Learning Defenses and Risks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646709
+Time-Aware Projections: Truly Node-Private Graph Statistics under Continual Observation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646676
+An Analysis of Recent Advances in Deepfake Image Detection in an Evolving Threat Landscape	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646853
+Everyone for Themselves? A Qualitative Study about Individual Security Setups of Open Source Software Contributors	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646799
+Budget Recycling Differential Privacy	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646786
+LLMs Cannot Reliably Identify and Reason About Security Vulnerabilities (Yet?): A Comprehensive Evaluation, Framework, and Benchmarks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646663
+On (the Lack of) Code Confidentiality in Trusted Execution Environments	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646767
+FCert: Certifiably Robust Few-Shot Classification with Foundation Models	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646639
+Signing in Four Public Software Package Registries: Quantity, Quality, and Influencing Factors	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646801
+Nightshade: Prompt-Specific Poisoning Attacks on Text-to-Image Generative Models	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646851
+Node-aware Bi-smoothing: Certified Robustness against Graph Injection Attacks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646863
+SoK: Technical Implementation and Human Impact of Internet Privacy Regulations	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646758
+CaFA: Cost-aware, Feasible Attacks With Database Constraints Against Neural Tabular Classifiers	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646817
+Real-Time Website Fingerprinting Defense via Traffic Cluster Anonymization	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646653
+Pulling Off The Mask: Forensic Analysis of the Deceptive Creator Wallets Behind Smart Contract Fraud	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646813
+Towards Smart Contract Fuzzing on GPU	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646637
+SoK: A Comprehensive Analysis and Evaluation of Docker Container Attack and Defense Mechanisms	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646668
+Need for Speed: Taming Backdoor Attacks with Speed and Precision	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646685
+Revisiting Black-box Ownership Verification for Graph Neural Networks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646808
+Routing Attacks on Cryptocurrency Mining Pools	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646806
+Measure-Observe-Remeasure: An Interactive Paradigm for Differentially-Private Exploratory Analysis	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646665
+Efficient Actively Secure DPF and RAM-based 2PC with One-Bit Leakage	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646747
+Children, Parents, and Misinformation on Social Media	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646861
+ARMOR: A Formally Verified Implementation of X.509 Certificate Chain Validation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646820
+Private Hierarchical Governance for Encrypted Messaging	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646757
+CryptoVampire: Automated Reasoning for the Complete Symbolic Attacker Cryptographic Model	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646703
+DP-Auditorium: a Large Scale Library for Auditing Differential Privacy	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646691
+SINBAD: Saliency-informed detection of breakage caused by ad blocking	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646760
+Learn What You Want to Unlearn: Unlearning Inversion Attacks against Machine Unlearning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646717
+Exploring the Orthogonality and Linearity of Backdoor Attacks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646641
+LACMUS: Latent Concept Masking for General Robustness Enhancement of DNNs	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646871
+BELT: Old-School Backdoor Attacks can Evade the State-of-the-Art Defense with Backdoor Exclusivity Lifting	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646881
+From Virtual Touch to Tesla Command: Unlocking Unauthenticated Control Chains From Smart Glasses for Vehicle Takeover	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646868
+"Watching over the shoulder of a professional": Why hackers make mistakes and how they fix them	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646873
+Leveraging Prefix Structure to Detect Volumetric DDoS Attack Signatures with Programmable Switches	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646832
+AquaSonic: Acoustic Manipulation of Underwater Data Center Operations and Resource Management	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646672
+Where URLs Become Weapons: Automated Discovery of SSRF Vulnerabilities in Web Applications	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646755
+SHERPA: Explainable Robust Algorithms for Privacy-preserved Federated Learning in Future Networks to Defend against Data Poisoning Attacks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646830
+Larger-scale Nakamoto-style Blockchains Don't Necessarily Offer Better Security	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646744
+Large-Scale Study of Vulnerability Scanners for Ethereum Smart Contracts	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646883
+Few-shot Unlearning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646697
+Attacking Byzantine Robust Aggregation in High Dimensions	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646844
+On Large Language Models' Resilience to Coercive Interrogation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646642
+Obelix: Mitigating Side-Channels through Dynamic Obfuscation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646762
+Non-Atomic Arbitrage in Decentralized Finance	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646836
+One for All and All for One: GNN-based Control-Flow Attestation for Embedded Devices	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646720
+Securely Fine-tuning Pre-trained Encoders Against Adversarial Examples	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646599
+LLMIF: Augmented Large Language Model for Fuzzing IoT Devices	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646659
+CoreLocker: Neuron-level Usage Control	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646797
+A Security Analysis of Honey Vaults	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646787
+From Chatbots to Phishbots?: Phishing Scam Generation in Commercial Large Language Models	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646856
+No Easy Way Out: the Effectiveness of Deplatforming an Extremist Forum to Suppress Hate and Harassment	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646800
+GrOVe: Ownership Verification of Graph Neural Networks using Embeddings	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646643
+Measuring the Effects of Stack Overflow Code Snippet Evolution on Open-Source Software Security	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646745
+SATURN: Host-Gadget Synergistic USB Driver Fuzzing	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646855
+NetShuffle: Circumventing Censorship with Shuffle Proxies at the Edge	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646652
+TuDoor Attack: Systematically Exploring and Exploiting Logic Vulnerabilities in DNS Response Pre-processing with Malformed Packets	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646751
+No Privacy Left Outside: On the (In-)Security of TEE-Shielded DNN Partition for On-Device ML	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646815
+BENZENE: A Practical Root Cause Analysis System with an Under-Constrained State Mutation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646698
+BUSted!!! Microarchitectural Side-Channel Attacks on the MCU Bus Interconnect	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646647
+Architectural Mimicry: Innovative Instructions to Efficiently Address Control-Flow Leakage in Data-Oblivious Programs	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646702
+MQTTactic: Security Analysis and Verification for Logic Flaws in MQTT Implementations	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646678
+To Boldly Go Where No Fuzzer Has Gone Before: Finding Bugs in Linux' Wireless Stacks through VirtIO Devices	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646822
+INVISILINE: Invisible Plausibly-Deniable Storage	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646803
+KAIROS: Practical Intrusion Detection and Investigation using Whole-system Provenance	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646673
+SoK: Safer Digital-Safety Research Involving At-Risk Users	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646660
+SwiftRange: A Short and Efficient Zero-Knowledge Range Argument For Confidential Transactions and More	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646857
+Do You Play It by the Books? A Study on Incident Response Playbooks and Influencing Factors	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646756
+mimoCrypt: Multi-User Privacy-Preserving Wi-Fi Sensing via MIMO Encryption	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646878
+Dropout Attacks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646869
+Synq: Public Policy Analytics Over Encrypted Data	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646768
+Serberus: Protecting Cryptographic Code from Spectres at Compile-Time	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646752
+JASMINE: Scale up JavaScript Static Security Analysis with Computation-based Semantic Explanation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646682
+UnTrustZone: Systematic Accelerated Aging to Expose On-chip Secrets	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646649
+The Role of User-Agent Interactions on Mobile Money Practices in Kenya and Tanzania	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646866
+Predecessor-aware Directed Greybox Fuzzing	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646882
+AFGen: Whole-Function Fuzzing for Applications and Libraries	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646877
+You Only Prompt Once: On the Capabilities of Prompt Learning on Large Language Models to Tackle Toxic Content	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646749
+PIRANA: Faster Multi-query PIR via Constant-weight Codes	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646690
+Sweep-UC: Swapping Coins Privately	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646880
+BounceAttack: A Query-Efficient Decision-based Adversarial Attack by Bouncing into the Wild	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646713
+Universal Neural-Cracking-Machines: Self-Configurable Password Models from Auxiliary Data	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646831
+DeepShuffle: A Lightweight Defense Framework against Adversarial Fault Injection Attacks on Deep Neural Networks in Multi-Tenant Cloud-FPGA	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646607
+Efficient and Generic Microarchitectural Hash-Function Recovery	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646827
+Device-Oriented Group Messaging: A Formal Cryptographic Analysis of Matrix' Core	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646860
+Security, Privacy, and Data-sharing Trade-offs When Moving to the United States: Insights from a Qualitative Study	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646788
+Side-Channel-Assisted Reverse-Engineering of Encrypted DNN Hardware Accelerator IP and Attack Surface Exploration	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646839
+Understanding and Bridging the Gap Between Unsupervised Network Representation Learning and Security Analytics	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646646
+SoK: The Long Journey of Exploiting and Defending the Legacy of King Harald Bluetooth	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646695
+LOKI: Large-scale Data Reconstruction Attack against Federated Learning through Model Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646724
+DeepTheft: Stealing DNN Model Architectures through Power Side Channel	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646681
+Certifying Zero-Knowledge Circuits with Refinement Types	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646715
+Practical Obfuscation of BLE Physical-Layer Fingerprints on Mobile Devices	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646661
+MMBD: Post-Training Detection of Backdoor Attacks with Arbitrary Backdoor Pattern Types Using a Maximum Margin Statistic	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646729
+Withdrawing is believing? Detecting Inconsistencies Between Withdrawal Choices and Third-party Data Collections in Mobile Apps	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646600
+It's Simplex! Disaggregating Measures to Improve Certified Robustness	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646689
+Shedding Light on CVSS Scoring Inconsistencies: A User-Centric Study on Evaluating Widespread Security Vulnerabilities	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646847
+Digital Security — A Question of Perspective. A Large-Scale Telephone Survey with Four At-Risk User Groups	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646701
+APP-Miner: Detecting API Misuses via Automatically Mining API Path Patterns	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646759
+Test-Time Poisoning Attacks Against Test-Time Adaptation Models	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646694
+Guessing on Dominant Paths: Understanding the Limitation of Wireless Authentication Using Channel State Information	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646746
+PassREfinder: Credential Stuffing Risk Prediction by Representing Password Reuse between Websites on a Graph	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646687
+SoK: Explainable Machine Learning in Adversarial Environments	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646794
+Titan : Efficient Multi-target Directed Greybox Fuzzing	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646769
+Secure Messaging with Strong Compromise Resilience, Temporal Privacy, and Immediate Decryption	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646742
+Automated Synthesis of Effect Graph Policies for Microservice-Aware Stateful System Call Specialization	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646601
+PolySphinx: Extending the Sphinx Mix Format With Better Multicast Support	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646781
+Revisiting Automotive Attack Surfaces: a Practitioners' Perspective	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646688
+BadVFL: Backdoor Attacks in Vertical Federated Learning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646664
+The Times They Are A-Changin': Characterizing Post-Publication Changes to Online News	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646700
+"False negative - that one is going to kill you." - Understanding Industry Perspectives of Static Analysis based Security Testing	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646636
+The Inventory is Dark and Full of Misinformation: Understanding Ad Inventory Pooling in the Ad-Tech Supply Chain	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646858
+Attacking and Improving the Tor Directory Protocol	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646693
+Injection Attacks Against End-to-End Encrypted Applications	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646849
+SyzTrust: State-aware Fuzzing on Trusted OS Designed for IoT Devices	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646675
+Multi-Instance Adversarial Attack on GNN-Based Malicious Domain Detection	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646677
+R-CAID: Embedding Root Cause Analysis within Provenance-based Intrusion Detection	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646671
+Formal Model-Driven Analysis of Resilience of GossipSub to Attacks from Misbehaving Peers	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646739
+Sabre: Cutting through Adversarial Noise with Adaptive Spectral Filtering and Input Reconstruction	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646818
+hinTS: Threshold Signatures with Silent Setup	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646864
+PIANO: Extremely Simple, Single-Server PIR with Sublinear Server Computation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646686
+Ligetron: Lightweight Scalable End-to-End Zero-Knowledge Proofs. Post-Quantum ZK-SNARKs on a Browser	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646776
+GPU.zip: On the Side-Channel Implications of Hardware-Based Graphical Data Compression	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646718
+Backdooring Multimodal Learning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646608
+MAWSEO: Adversarial Wiki Search Poisoning for Illicit Online Promotion	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646819
+Distribution Preserving Backdoor Attack in Self-supervised Learning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646825
+Cerberus: Enabling Efficient and Effective In-Network Monitoring on Programmable Switches	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646662
+Text-CRS: A Generalized Certified Robustness Framework against Textual Adversarial Attacks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646716
+Orca: FSS-based Secure Training and Inference with GPUs	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646833
+Combing for Credentials: Active Pattern Extraction from Smart Reply	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646876
+ALIF: Low-Cost Adversarial Audio Attacks on Black-Box Speech Platforms using Linguistic Features	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646791
+AirTaint: Making Dynamic Taint Analysis Faster and Easier	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646714
+Multi-Stage Group Key Distribution and PAKEs: Securing Zoom Groups against Malicious Servers without New Security Elements	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646726
+eAUDIT: A Fast, Scalable and Deployable Audit Data Collection System	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646884
+Wear's my Data? Understanding the Cross-Device Runtime Permission Model in Wearables	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646680
+Don't Shoot the Messenger: Localization Prevention of Satellite Internet Users	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646696
+Why Does Little Robustness Help? A Further Step Towards Understanding Adversarial Transferability	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646840
+Jbeil: Temporal Graph-Based Inductive Learning to Infer Lateral Movement in Evolving Enterprise Networks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646732
+Pianist: Scalable zkRollups via Fully Distributed Zero-Knowledge Proofs	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646741
+Springproofs: Efficient Inner Product Arguments for Vectors of Arbitrary Length	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646872
+SoK: Collusion-resistant Multi-party Private Set Intersections in the Semi-honest Model	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646669
+SoK: Privacy-Preserving Data Synthesis	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646785
+Enforcing End-to-end Security for Remote Conferencing	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10646740

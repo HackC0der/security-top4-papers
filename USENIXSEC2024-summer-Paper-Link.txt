@@ -1,0 +1,83 @@
+82
+"Belt and suspenders" or "just red tape"?: Investigating Early Artifacts and User Perceptions of IoT App Security Certification,https://www.usenix.org/system/files/usenixsecurity24-mandal.pdf
+"I Don't Know If We're Doing Good. I Don't Know If We're Doing Bad": Investigating How Practitioners Scope, Motivate, and Conduct Privacy Work When Developing AI Products,https://www.usenix.org/system/files/usenixsecurity24-lee.pdf
+A High Coverage Cybersecurity Scale Predictive of User Behavior,https://www.usenix.org/system/files/usenixsecurity24-sawaya.pdf
+A Taxonomy of C Decompiler Fidelity Issues,https://www.usenix.org/system/files/usenixsecurity24-dramko.pdf
+ABACuS: All-Bank Activation Counters for Scalable and Low Overhead RowHammer Mitigation,https://www.usenix.org/system/files/usenixsecurity24-olgun.pdf
+ACAI: Protecting Accelerator Execution with Arm Confidential Computing Architecture,https://www.usenix.org/system/files/usenixsecurity24-sridhara.pdf
+ATTention Please! An Investigation of the App Tracking Transparency Permission,https://www.usenix.org/system/files/usenixsecurity24-mohamed.pdf
+Accelerating Secure Collaborative Machine Learning with Protocol-Aware RDMA,https://www.usenix.org/system/files/usenixsecurity24-ren.pdf
+Ahoy SAILR! There is No Need to DREAM of C: A Compiler-Aware Structuring Algorithm for Binary Decompilation,https://www.usenix.org/system/files/usenixsecurity24-basque.pdf
+Atropos: Effective Fuzzing of Web Applications for Server-Side Vulnerabilities,https://www.usenix.org/system/files/usenixsecurity24-guler.pdf
+AutoFHE: Automated Adaption of CNNs for Efficient Evaluation over FHE,https://www.usenix.org/system/files/usenixsecurity24-ao.pdf
+Automated Large-Scale Analysis of Cookie Notice Compliance,https://www.usenix.org/system/files/usenixsecurity24-bouhoula.pdf
+Batch PIR and Labeled PSI with Oblivious Ciphertext Compression,https://www.usenix.org/system/files/usenixsecurity24-bienstock.pdf
+CAMP: Compiler and Allocator-based Heap Memory Protection,https://www.usenix.org/system/files/usenixsecurity24-lin-zhenpeng.pdf
+CacheWarp: Software-based Fault Injection using Selective State Reset,https://www.usenix.org/system/files/usenixsecurity24-zhang-ruiyi.pdf
+Can Virtual Reality Protect Users from Keystroke Inference Attacks?,https://www.usenix.org/system/files/usenixsecurity24-yang-zhuolin.pdf
+Cascade: CPU Fuzzing via Intricate Program Generation,https://www.usenix.org/system/files/usenixsecurity24-solt.pdf
+Closed-Form Bounds for DP-SGD against Record-level Inference Attacks,https://www.usenix.org/system/files/usenixsecurity24-cherubin.pdf
+Code is not Natural Language: Unlock the Power of Semantics-Oriented Graph Representation for Binary Code Similarity Detection,https://www.usenix.org/system/files/usenixsecurity24-he-haojie.pdf
+DaCapo: Automatic Bootstrapping Management for Efficient Fully Homomorphic Encryption,https://www.usenix.org/system/files/usenixsecurity24-cheon.pdf
+Dancer in the Dark: Synthesizing and Evaluating Polyglots for Blind Cross-Site Scripting,https://www.usenix.org/system/files/usenixsecurity24-kirchner.pdf
+Devil in the Room: Triggering Audio Backdoors in the Physical World,https://www.usenix.org/system/files/usenixsecurity24-chen-meng.pdf
+Dissecting Privacy Perspectives of Websites Around the World: "Aceptar Todo, Alle Akzeptieren, Accept All...",https://www.usenix.org/system/files/usenixsecurity24-ogut.pdf
+Does Online Anonymous Market Vendor Reputation Matter?,https://www.usenix.org/system/files/usenixsecurity24-cuevas.pdf
+Exploring Covert Third-party Identifiers through External Storage in the Android New Era,https://www.usenix.org/system/files/usenixsecurity24-dong-zikan.pdf
+FFXE: Dynamic Control Flow Graph Recovery for Embedded Firmware Binaries,https://www.usenix.org/system/files/usenixsecurity24-tsang.pdf
+Finding Traceability Attacks in the Bluetooth Low Energy Specification and Its Implementations,https://www.usenix.org/system/files/usenixsecurity24-wu-jianliang.pdf
+Fingerprinting Obfuscated Proxy Traffic with Encapsulated TLS Handshakes,https://www.usenix.org/system/files/usenixsecurity24-xue-fingerprinting.pdf
+FraudWhistler: A Resilient, Robust and Plug-and-play Adversarial Example Detection Method for Speaker Recognition,https://www.usenix.org/system/files/usenixsecurity24-wang-kun.pdf
+Go Go Gadget Hammer: Flipping Nested Pointers for Arbitrary Data Leakage,https://www.usenix.org/system/files/usenixsecurity24-tobah.pdf
+Hermes: Unlocking Security Analysis of Cellular Network Protocols by Synthesizing Finite State Machines from Natural Language Specifications,https://www.usenix.org/system/files/usenixsecurity24-al-ishtiaq.pdf
+Hijacking Attacks against Neural Network by Analyzing Training Data,https://www.usenix.org/system/files/usenixsecurity24-ge-hijacking.pdf
+How WEIRD is Usable Privacy and Security Research?,https://www.usenix.org/system/files/usenixsecurity24-hasegawa.pdf
+Is It a Trap? A Large-scale Empirical Study And Comprehensive Assessment of Online Automated Privacy Policy Generators for Mobile Apps,https://www.usenix.org/system/files/usenixsecurity24-pan-shidong-trap.pdf
+K-Waay: Fast and Deniable Post-Quantum X3DH without Ring Signatures,https://www.usenix.org/system/files/usenixsecurity24-collins.pdf
+Key Recovery Attacks on Approximate Homomorphic Encryption with Non-Worst-Case Noise Flooding Countermeasures,https://www.usenix.org/system/files/usenixsecurity24-guo-qian_1.pdf
+Less is More: Revisiting the Gaussian Mechanism for Differential Privacy,https://www.usenix.org/system/files/usenixsecurity24-ji.pdf
+MAGIC: Detecting Advanced Persistent Threats via Masked Graph Representation Learning,https://www.usenix.org/system/files/usenixsecurity24-jia-zian.pdf
+Machine Learning needs Better Randomness Standards: Randomised Smoothing and PRNG-based attacks,https://www.usenix.org/system/files/usenixsecurity24-dahiya.pdf
+ModelGuard: Information-Theoretic Defense Against Model Extraction Attacks,https://www.usenix.org/system/files/usenixsecurity24-tang.pdf
+Mudjacking: Patching Backdoor Vulnerabilities in Foundation Models,https://www.usenix.org/system/files/usenixsecurity24-liu-hongbin.pdf
+NetShaper: A Differentially Private Network Side-Channel Mitigation System,https://www.usenix.org/system/files/usenixsecurity24-sabzi.pdf
+Neural Network Semantic Backdoor Detection and Mitigation: A Causality-Based Approach,https://www.usenix.org/system/files/usenixsecurity24-sun-bing.pdf
+On Data Fabrication in Collaborative Vehicular Perception: Attacks and Countermeasures,https://www.usenix.org/system/files/usenixsecurity24-zhang-qingzhao.pdf
+Opportunistic Data Flow Integrity for Real-time Cyber-physical Systems Using Worst Case Execution Time Reservation,https://www.usenix.org/system/files/usenixsecurity24-wang-yujie.pdf
+Pixel Thief: Exploiting SVG Filter Leakage in Firefox and Chrome,https://www.usenix.org/system/files/usenixsecurity24-oconnell.pdf
+Practical Security Analysis of Zero-Knowledge Proof Circuits,https://www.usenix.org/system/files/usenixsecurity24-wen_1.pdf
+Quantifying Privacy Risks of Prompts in Visual Prompt Learning,https://www.usenix.org/system/files/usenixsecurity24-wu-yixin.pdf
+RECORD: A RECeption-Only Region Determination Attack on LEO Satellite Users,https://www.usenix.org/system/files/usenixsecurity24-jedermann.pdf
+Racing on the Negative Force: Efficient Vulnerability Root-Cause Analysis through Reinforcement Learning on Counterexamples,https://www.usenix.org/system/files/usenixsecurity24-xu-dandan.pdf
+ResolverFuzz: Automated Discovery of DNS Resolver Vulnerabilities with Query-Response Fuzzing,https://www.usenix.org/system/files/usenixsecurity24-zhang-qifan.pdf
+SWOOSH: Efficient Lattice-Based Non-Interactive Key Exchange,https://www.usenix.org/system/files/usenixsecurity24-gajland.pdf
+Scalable Multi-Party Computation Protocols for Machine Learning in the Honest-Majority Setting,https://www.usenix.org/system/files/usenixsecurity24-liu-fengrun.pdf
+Security and Privacy Analysis of Samsung's Crowd-Sourced Bluetooth Location Tracking System,https://www.usenix.org/system/files/usenixsecurity24-yu-tingfeng.pdf
+SecurityNet: Assessing Machine Learning Vulnerabilities on Public Models,https://www.usenix.org/system/files/usenixsecurity24-zhang-boyang.pdf
+SledgeHammer: Amplifying Rowhammer via Bank-level Parallelism,https://www.usenix.org/system/files/usenixsecurity24-kang.pdf
+SmartCookie: Blocking Large-Scale SYN Floods with a Split-Proxy Defense on Programmable Data Planes,https://www.usenix.org/system/files/usenixsecurity24-yoo.pdf
+SpecLFB: Eliminating Cache Side Channels in Speculative Executions,https://www.usenix.org/system/files/usenixsecurity24-cheng-xiaoyu.pdf
+Spider-Scents: Grey-box Database-aware Web Scanning for Stored XSS,https://www.usenix.org/system/files/usenixsecurity24-olsson.pdf
+Splitting the Difference on Adversarial Training,https://www.usenix.org/system/files/usenixsecurity24-levi.pdf
+Swipe Left for Identity Theft: An Analysis of User Data Privacy Risks on Location-based Dating Apps,https://www.usenix.org/system/files/usenixsecurity24-dhondt.pdf
+Sync+Sync: A Covert Channel Built on fsync with Storage,https://www.usenix.org/system/files/usenixsecurity24-jiang-qisheng.pdf
+The Challenges of Bringing Cryptography from Research Papers to Products: Results from an Interview Study with Experts,https://www.usenix.org/system/files/usenixsecurity24-fischer.pdf
+The Effect of Design Patterns on (Present and Future) Cookie Consent Decisions,https://www.usenix.org/system/files/usenixsecurity24-bielova.pdf
+The Unpatchables: Why Municipalities Persist in Running Vulnerable Hosts,https://www.usenix.org/system/files/usenixsecurity24-ethembabaoglu.pdf
+Tossing in the Dark: Practical Bit-Flipping on Gray-box Deep Neural Networks for Runtime Trojan Injection,https://www.usenix.org/system/files/usenixsecurity24-wang-zihao-tossing.pdf
+Two Shuffles Make a RAM: Improved Constant Overhead Zero Knowledge RAM,https://www.usenix.org/system/files/usenixsecurity24-yang-yibin.pdf
+Understanding How to Inform Blind and Low-Vision Users about Data Privacy through Privacy Question Answering Assistants,https://www.usenix.org/system/files/usenixsecurity24-feng-yuanyuan.pdf
+Understanding the Security and Privacy Implications of Online Toxic Content on Refugees,https://www.usenix.org/system/files/usenixsecurity24-arunasalam.pdf
+Unleashing the Power of Type-Based Call Graph Construction by Using Regional Pointer Information,https://www.usenix.org/system/files/usenixsecurity24-cai-yuandao.pdf
+Unpacking Privacy Labels: A Measurement and Developer Perspective on Google's Data Safety Section,https://www.usenix.org/system/files/usenixsecurity24-khandelwal.pdf
+Unveiling the Secrets without Data: Can Graph Neural Networks Be Exploited through Data-Free Model Extraction Attacks?,https://www.usenix.org/system/files/usenixsecurity24-zhuang.pdf
+VeriSimplePIR: Verifiability in SimplePIR at No Online Cost for Honest Servers,https://www.usenix.org/system/files/usenixsecurity24-de-castro.pdf
+Voice App Developer Experiences with Alexa and Google Assistant: Juggling Risks, Liability, and Security,https://www.usenix.org/system/files/usenixsecurity24-seymour.pdf
+Vulnerability-oriented Testing for RESTful APIs,https://www.usenix.org/system/files/usenixsecurity24-du.pdf
+WEBRR: A Forensic System for Replaying and Investigating Web-Based Attacks in The Modern Web,https://www.usenix.org/system/files/usenixsecurity24-allen.pdf
+What IF Is Not Enough? Fixing Null Pointer Dereference With Contextual Check,https://www.usenix.org/system/files/usenixsecurity24-xing-yunlong.pdf
+When the User Is Inside the User Interface: An Empirical Study of UI Security Properties in Augmented Reality,https://www.usenix.org/system/files/usenixsecurity24-cheng-kaiming.pdf
+Why Aren't We Using Passkeys? Obstacles Companies Face Deploying FIDO2 Passwordless Authentication,https://www.usenix.org/system/files/usenixsecurity24-lassak.pdf
+Yes, One-Bit-Flip Matters! Universal DNN Model Inference Depletion with Runtime Code Fault Injection,https://www.usenix.org/system/files/usenixsecurity24-li-shaofeng.pdf
+You Cannot Escape Me: Detecting Evasions of SIEM Rules in Enterprise Networks,https://www.usenix.org/system/files/usenixsecurity24-uetz.pdf
+Your Firmware Has Arrived: A Study of Firmware Update Vulnerabilities,https://www.usenix.org/system/files/usenixsecurity24-wu-yuhao.pdf

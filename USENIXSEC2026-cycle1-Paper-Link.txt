@@ -1,0 +1,157 @@
+156
+"Abuse Risks are Often Inherent to Product Features": Exploring AI Vendors' Bug Bounty and Responsible Disclosure Policies,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_piao.pdf
+"Oh, what people would do with my knife?" Navigating the Dual-Use Dilemma in PoC Exploit Development, Disclosure, and Community Dynamics,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_al-alsadi.pdf
+"Your imaging may be stone-cold normal, but if they look sick, they're going to get admitted": An Investigation of Clinicians' Perceptions of Impact & Likelihood of Security Failures,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_thompson-iii.pdf
+A Distortion-minimization Watermarking Framework for Large Language Models: Larger Capacity, Stronger Robustness and Higher Quality,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_zhai.pdf
+A Large-Scale Study of Personalized Phishing using Large Language Models,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_czybik.pdf
+A Midsummer Meme's Dream: Investigating Market Manipulations in the Meme Coin Ecosystem,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_mongardini.pdf
+ARM MTE Performance in Practice,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_noh.pdf
+Adversarial Patch EXterminator: Zero-Shot and Patch-Agnostic Defense Framework Against Adversarial Patch Attacks,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wang-jiayimei.pdf
+Ajax: Fast Threshold Fully Homomorphic Encryption without Noise Flooding,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_hu.pdf
+Analyzing the WebRTC Ecosystem and Breaking Authentication in DTLS-SRTP,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_bach.pdf
+Anonymous Tokens with Designated-Reader Metadata Bit,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_tu.pdf
+Arguzz: Testing zkVMs for Soundness and Completeness Bugs,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_hochrainer.pdf
+Assessing LLM Response Quality in the Context of Technology-Facilitated Abuse,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_prakash.pdf
+Assumption-Free Fuzzy PSI via Predicate Encryption,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_blass.pdf
+Attacks on Approximate Caches in Text-to-Image Diffusion Models,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_sun.pdf
+Attesting Model Lineage by Consisted Knowledge Evolution with Fine-Tuning Trajectory,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_shang.pdf
+Autonomy Comes with Costs: Detecting Denial-of-Service Vulnerabilities Caused by Resource Abusing in LLM-based Agents,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_luo.pdf
+B-Privacy: Defining and Enforcing Privacy in Weighted Voting,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_breckenridge.pdf
+BADControl: Backdoor Attacks Against Control Systems,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_burbano.pdf
+BatchBoot: Fast Batched Bootstrapping for TFHE scheme and Practical Applications,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_li-zhihao.pdf
+Behind Bars: A Side-Channel Attack on NVIDIA MIG Cache Partitioning Using Memory Barriers,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_gu-cheng.pdf
+Bond: Constraint-Directed Fuzzing for Automated Validation of Taint Analysis Results in Linux-based IoT Firmware,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_peng-jiaqian.pdf
+Breaking Widely Deployed Perceptual Hash Functions: Black-Box Collisions in Apple NeuralHash and Microsoft PhotoDNA,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_leblanc-albarel.pdf
+Bridges to Self: Silent Web-to-App Tracking on Mobile via Localhost,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_vlummens.pdf
+Bridging Bitcoin to Second Layers via BitVM2,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_woll.pdf
+Bridging Usability and Performance: A Tensor Compiler for Autovectorizing Homomorphic Encryption,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_chen-edward.pdf
+Can we estimate privacy vulnerability of individual records? Towards Mitigating Attribute Inference Attacks on ML Models,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kabir.pdf
+Chameleon Channels: Measuring YouTube Accounts Repurposed for Deception and Profit,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_cuevas.pdf
+CombiSan: Unifying Software Sanitizers for Comprehensive Fuzzing,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_marini.pdf
+CompLeak: Deep Learning Model Compression Exacerbates Privacy Leakage,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_li-na.pdf
+Concretely Efficient Blind Signatures Based on VOLE-in-the-Head Proofs and the MAYO Trapdoor,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_baum.pdf
+Cracking Federated Privacy: Initialization-Resilient Gradient Inversion with Fine-Grained Reconstruction,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_zhu-kaiming.pdf
+Cracks in the Walled Garden: Dissecting the Gray-Market of Unauthorized iOS App Distribution via Ad Hoc Sideloading,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_liu-yijing.pdf
+CuSafe: Capturing Memory Corruption on NVIDIA GPUs,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_lu.pdf
+Cutting the Gordian Knot: Detecting Malicious PyPI Packages via a Knowledge-Mining Framework,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_guo-wenbo.pdf
+DDR-SSE: Duplicated Retrieval of Documents for System-wide Secure Searchable Symmetric Encryption,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_gui.pdf
+DNS Cache Poisoning Like it's 2006,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_ben-simhon.pdf
+DaLens: Charting DNS Self-Amplification Threats at Large,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_xu.pdf
+Differential Trust: Dynamic Multi-Authority Anonymous Credentials with Epoch-Weighted Updates,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_li-chen.pdf
+Digital Risks and Coping Practices among Roblox Game Creators,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_song-qiurong.pdf
+Distributed Synthesis of Differentially Private Tabular Datasets,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_fu.pdf
+Distributed Vector Commitments and Their Applications,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_gao.pdf
+E2E-AKMA: An End-to-End Secure and Privacy-Enhancing AKMA Protocol Against the Anchor Function Compromise,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_li-yueming.pdf
+Efficient Threshold ML-DSA,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_celi.pdf
+Efficient and High-Accuracy Secure Two-Party Protocols for a Class of Functions with Real-number Inputs,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_guo-hao.pdf
+End-to-End Encrypted Collaborative Documents,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_knabenhans.pdf
+FABS: Fast Attribute-Based Signatures,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_chen-liqun.pdf
+FIRA: Enabling Automatic Forensic Investigation of Unmanned Aerial Vehicles,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_huang-yizhi.pdf
+Fend for Yourself! Backdoor Purification in Federated Graph Learning with an Evolving Knowledge Anchor,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_zhu-chengcheng.pdf
+FirmReBugger: A Benchmark Framework for Monolithic Firmware Fuzzers,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_duong.pdf
+From Easy to Hard++: Promoting Differentially Private Image Synthesis Through Spatial-Frequency Curriculum,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_gong.pdf
+From Mirai to Gorilla: Deep Dive into a Long-Lasting DDoS-for-Hire Botnet,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_weyns.pdf
+From Texts to Rules: Generating Sigma Rules with Large Language Models from Cyber Threat Reports,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_cai.pdf
+Garuda and Pari: Faster and Smaller SNARKs via Equifficient Polynomial Commitments,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_dellepere.pdf
+GateBreaker: Gate-Guided Attacks on Mixture-of-Expert LLMs,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wu.pdf
+HAMLOCK: HArdware-Model LOgically Combined attacK,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_amgain.pdf
+Heli: Heavy-Light Private Aggregation,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_lehmkuhl.pdf
+Hop: A Modern Transport and Remote Access Protocol,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_flammarion.pdf
+Hydrangea: Optimistic Two-Round Partial Synchrony with Improved Fault Resilience,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_shrestha.pdf
+Identifying Provenance of Generative Text-to-Image Models,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_ha.pdf
+Imitative Membership Inference Attack,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_du.pdf
+Inconsistent, Incomplete, and Insecure: A Survey of Account Security Interfaces,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_bhattacharya.pdf
+Inference Attacks Against Graph Generative Diffusion Models,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wang-xiuling.pdf
+InstantOMR: Oblivious Message Retrieval with Low Latency and Optimal Parallelizability,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_liang.pdf
+InstrSem: Automatically and Generically Inferring Semantics of (Undocumented) CPU Instructions,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_hetterich-lorenz-instrsem.pdf
+Interpolation-Based Optimization for Enforcing lp-Norm Metric Differential Privacy in Continuous and Fine-Grained Domains,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_qiu.pdf
+Invariant-Guided Logical Testing of Open RAN Controllers,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_yang-tianchang.pdf
+JailbreakScope: Interpreting Jailbreak Mechanism through Representation and Circuit Analyses,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_he.pdf
+KernelRCA: Facilitating Root Cause Analysis of Memory Corruptions in Linux Kernel with Contextual Causality Chain,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_gu-kangzheng.pdf
+Khost: KVM-based Near Native MCU Firmware Rehosting,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wang-chunlin.pdf
+LPG: Raise Your Location Privacy Game in Direct-to-Cell LEO Satellite Networks,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_shi.pdf
+Lethe: Purifying Backdoored Large Language Models with Knowledge Dilution,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_chen-chen.pdf
+Leveraging Cryptographic Simulator Synthesis for Formally Verifying the FOO E-Voting Protocol,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_baelde.pdf
+Libra: Pattern-Scheduling Co-Optimization for Cross-Scheme FHE Code Generation over GPGPU,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_bian.pdf
+Logos: Robust Sharding Blockchain With Fast Processing and Optimal Cross-Shard Overhead,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_liu-yizhong.pdf
+Lost in Blockchain Address Misuse: Hidden Cross-Platform Risks and Their Security Impact,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_shao.pdf
+Love, Lies, and Language Models: Investigating AI's Role in Romance-Baiting Scams,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_gressel.pdf
+M-Step: A Single-Stepping Framework for Side-Channel Analysis on TrustZone-M,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_rodrigues.pdf
+MASLeak: Investigating and Exposing Intellectual Property Leakage Vulnerabilities in Multi-Agent Systems,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wang-liwen.pdf
+MULCOTAINT: Towards Efficient Multi-tag Dynamic Taint Analysis via Hardware/Software Co-design,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_qi-bing.pdf
+Membership Inference Attacks on Tokenizers of Large Language Models,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_tong.pdf
+Memclave: Secure In-memory Enclave for Untrusted Hosts,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_choudhari.pdf
+Missing, Present and Conflicting: A Large Scale Analysis of IoT Update Information in the EU Market,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_vetrivel.pdf
+NOIR: Privacy-Preserving Generation of Code with Open-Source LLMs,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_nguyen.pdf
+Network-Level Prompt and Trait Leakage in Local Research Agents,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_jeong.pdf
+Nudge: A Private Recommendations Engine,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_henzinger.pdf
+OS-Sanitizer: System-wide Latent Defect Inference in Linux Applications,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_crump.pdf
+On Evaluating the Robustness of Large Vision-Language Models via Untargeted Modality Alignment Breaking Adversarial Attack,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_li-zhichao.pdf
+Opossum Attack: Application Layer Desynchronization using Opportunistic TLS,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_merget.pdf
+Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_chang.pdf
+PANGOLIN: Fuzzing Multilingual IoT Firmware with LLM-Driven Code Analysis,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_jia.pdf
+PICS: Private Intersection over Committed (and reusable) Sets,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_goel.pdf
+PROBE+DETECT+MITIGATE (PDM): Enabling Cloud Tenants to Self-Defend against Microarchitectural Attacks,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_daneshmand.pdf
+Patch-Guided Vulnerability Detection: Extracting Java API Security Rules via Attack–Defense Cross-Analysis,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_chen-bofei.pdf
+PrivacyShield: Relaying BLE Beacons to Counter Unsolicited Tracking,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_hofhammer.pdf
+Provable Secure Steganography Based on Adaptive Dynamic Sampling,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_pang.pdf
+Quantifying Large Language Model Attacks Through the Lens of Model Cognition,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_liu-xiuming.pdf
+Quorus: Efficient, Scalable Threshold ML-DSA Signatures from MPC,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_bienstock.pdf
+RBOOT: Accelerating Homomorphic Neural Network Inference by Fusing ReLU within Bootstrapping,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_yang-zhaomin.pdf
+Residual-PAC Privacy: Automatic Privacy Control Beyond the Gaussian Barrier,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_zhang-tao.pdf
+Revealing the Dark Side of Smart Accounts: An Empirical Study of EIP-7702 Incurred Risks in Blockchain Ecosystem,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_huang-mingyuan.pdf
+SMASH: Scalable Maliciously Secure Hybrid Multi-party Computation Framework for Privacy-Preserving Large Language Models,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_lv.pdf
+SafeFFI: Efficient Sanitization at the Boundary Between Safe and Unsafe Code in Rust and Mixed-Language Applications,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_braunsdorf.pdf
+Scribe: Low-memory SNARKs via Read-Write Streaming,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_baweja.pdf
+Secure Protocol Composition under Dynamic Corruption: Scaling Up Symbolic Analysis for Real-World Security Properties,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_cremers.pdf
+Security and Privacy Analysis of Tile's Location Tracking Protocol,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kumar.pdf
+Semantics Over Syntax: Uncovering Pre-Authentication 5G Baseband Vulnerabilities,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_huang-qiqing.pdf
+Shadowfax: Hybrid Security and Deniability for AKEMs,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_gajland.pdf
+Shred-to-Shine Metamorphosis of (Distributed) Polynomial Commitments,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_li-weihan.pdf
+Side-Channel Attacks on Open vSwitch,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kim-daewoo.pdf
+Silicon Heist: (Ransom) Attacks for Cloud FPGAs via Privilege Escalation,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_klix.pdf
+Sirens' Whisper: Inaudible Near-Ultrasonic Jailbreaks of Speech-Driven LLMs,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_ling.pdf
+SoK: Attack and Defense Landscape of Agentic AI Systems,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kim-juhee-agentic.pdf
+SoK: PHILTER: Uncovering Security and Functional Gaps in AI-based Phishing Website Detection Literature via an LLM-based Reasoning Framework,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_alam.pdf
+SoK: Security of Cyber-physical Systems Under Intentional Electromagnetic Interference Attacks,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_jiang-qinhong.pdf
+SophOMR: Improved Oblivious Message Retrieval from SIMD-Aware Homomorphic Compression,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_lee.pdf
+StackWarp: Breaking AMD SEV-SNP Integrity via Deterministic Stack-Pointer Manipulation through the CPU's Stack Engine,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_zhang-ruiyi.pdf
+Static Detection of TOCTOU Bugs Caused by Kernel Races,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_han.pdf
+Stayin' Alive: How Global Stolen Data Markets Thrive on Telegram,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_marjanov.pdf
+Streaming Function Secret Sharing and Its Applications,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_song-xiangfu.pdf
+Sy-FAR: Symmetry-based Fair Adversarial Robustness,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_najjar.pdf
+TIMESLICE-SANDWICH: A GPU Side-Channel Attack Exploiting Time-Sliced Scheduling,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kim-hodong.pdf
+The Adverse Effects of Omitting Records in Differential Privacy: How Sampling and Suppression Degrade the Privacy–Utility Tradeoff,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_miranda-pascual.pdf
+The Art of Hide and Seek: Making Pickle-Based Model Supply Chain Poisoning Stealthy Again,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_liu-tong_0.pdf
+The Prompt Stealing Fallacy: Rethinking Metrics, Attacks, and Defenses,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_deng.pdf
+The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_jannett.pdf
+TopFeaRe: Locating Critical State of Adversarial Resilience for Graphs Regarding Topology-Feature Entanglement,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_fan.pdf
+Tracegram: Framing Trace-Level Traffic Analysis with Temporally-Aware Multiple Instance Learning,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_qu.pdf
+Transparent Dictionaries from Polynomial Commitments,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_hafezi.pdf
+TrojPix: Electromagnetic Covert Channels via Imperceptible Pixel Modulation,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_zhang-guoming.pdf
+Trustworthy and Confidential SBOM Exchange,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_ishgair.pdf
+Turn Your Face Into An Attack Surface: Screen Attack Using Facial Reflections in Video Conferencing,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_huang-yong.pdf
+Unbalanced Fuzzy Private Set Intersection for L_infinity Distance: Achieving Sublinear Communication with Large Set Size,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_meng.pdf
+UncoreBleed: AEX-Free, High-Resolution, and Low-Noise Side-Channel Attacks on SGX Enclaved Execution,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_chen-decheng.pdf
+United We Defend: Collaborative Membership Inference Defenses in Federated Learning,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_bai.pdf
+Unlocking the True Potential of Decryption Failure Oracles: A Hybrid Adaptive-LDPC Attack on ML-KEM Using Imperfect Oracles,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_guo-qian.pdf
+VIPER Strike: Defeating Visual Reasoning CAPTCHAs via Structured Vision–Language Inference,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_qi-minfeng.pdf
+VSG-Safe: Spotting NSFW Video through Cross-Frame Evidence,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_zhang-yuyang.pdf
+VeCT: Secure and Efficient Constant-Time Code Rewriting with Vector Extensions,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_jiang-qisheng.pdf
+VidLeaks: Membership Inference Attacks Against Text-to-Video Models,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wang-li.pdf
+Vεrity: Verifiable Local Differential Privacy,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_bell.pdf
+WAVED: Principled Identification of Off-Path Exploitable Weak Verifications within the TCP/IP Protocol Suite,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_zhao-yizhou.pdf
+WILD Attack: Stealthy Undermining of Wi-Fi-Based Geolocation Through Remote Crowdsourced Data Injection,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_zhu-changjia.pdf
+When AIOps Become "AI Oops": Subverting LLM-driven IT Operations via Telemetry Manipulation,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_pasquini.pdf
+When Fun Turns Toxic: A First Look at Aggressive Advertising in Mini-games,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_chen-pei.pdf
+When Memory Becomes a Vulnerability: Towards Multi-turn Jailbreak Attacks against Text-to-Image Generation Systems,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_zhao-shiqian.pdf
+When Updates Backfire: A Black-Box Security Analysis of Desktop Software Update Mechanisms,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wan.pdf
+Why Johnny Adopts Identity-Based Software Signing: A Usability Case Study of Sigstore,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kalu.pdf
+Window-based Membership Inference Attacks Against Fine-tuned Large Language Models,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_chen-yuetian.pdf
+XGuardian: Towards Generalized, Explainable and More Effective Server-side Anti-cheat in First-Person Shooter Games,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_zhang-jiayi.pdf
+You Know Why, but Still Rely: The Impact of Explainable AI on Trust, Task Load, and Performance in Cybersecurity Decision-Making,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_roch.pdf
+Zero Knowledge (About) Encryption: A Comparative Security Analysis of Three Cloud-based Password Managers,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_scarlata.pdf
+ZipPIR: High-throughput Single-server PIR without Client-side Storage,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_mahdavi.pdf
+kSFS: Repurposing a Microkernel-like Interface for Fast and Secure In-Kernel Linux File Systems,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_peng-dinglan.pdf
+mmCipher: Batching Post-Quantum Public Key Encryption Made Bandwidth-Optimal,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wang-hongxiao.pdf
+vCause: Efficient and Verifiable Causality Analysis for Cloud-based Endpoint Auditing,https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_song-qiyang.pdf

@@ -1,0 +1,95 @@
+94
+A Robust Counting Sketch for Data Plane Intrusion Detection,https://www.ndss-symposium.org/wp-content/uploads/2023-102-paper.pdf
+A Security Study about Electron Applications and a Programming Methodology to Tame DOM Functionalities,https://www.ndss-symposium.org/wp-content/uploads/2023-305-paper.pdf
+A Systematic Study of the Consistency of Two-Factor Authentication User Journeys on Top-Ranked Websites,https://www.ndss-symposium.org/wp-content/uploads/2023-362-paper.pdf
+Access Your Tesla without Your Awareness: Compromising Keyless Entry System of Model 3,https://www.ndss-symposium.org/wp-content/uploads/2023-82-paper.pdf
+Accountable Javascript Code Delivery,https://www.ndss-symposium.org/wp-content/uploads/2023-96-paper.pdf
+Adversarial Robustness for Tabular Data through Cost and Utility Awareness,https://www.ndss-symposium.org/wp-content/uploads/2023-924-paper.pdf
+An OS-agnostic Approach to Memory Forensics,https://www.ndss-symposium.org/wp-content/uploads/2023-398-paper.pdf
+Anomaly Detection in the Open World: Normality Shift Detection, Explanation, and Adaptation,https://www.ndss-symposium.org/wp-content/uploads/2023-830-paper.pdf
+Assessing the Impact of Interface Vulnerabilities in Compartmentalized Software,https://www.ndss-symposium.org/wp-content/uploads/2023-117-paper.pdf
+Attacks as Defenses: Designing Robust Audio CAPTCHAs Using Attacks on Automatic Speech Recognition Systems,https://www.ndss-symposium.org/wp-content/uploads/2023-243-paper.pdf
+AuthentiSense: A Scalable Behavioral Biometrics Authentication Scheme using Few-Shot Learning for Mobile Platforms,https://www.ndss-symposium.org/wp-content/uploads/2023-194-paper.pdf
+Automata-Based Automated Detection of State Machine Bugs in Protocol Implementations,https://www.ndss-symposium.org/wp-content/uploads/2023-68-paper.pdf
+Backdoor Attacks Against Dataset Distillation,https://www.ndss-symposium.org/wp-content/uploads/2023-287-paper.pdf
+BARS: Local Robustness Certification for Deep Learning based Traffic Analysis Systems,https://www.ndss-symposium.org/wp-content/uploads/2023-508-paper.pdf
+BEAGLE: Forensics of Deep Learning Backdoor Attack for Better Defense,https://www.ndss-symposium.org/wp-content/uploads/2023-944-paper.pdf
+BinaryInferno: A Semantic-Driven Approach to Field Inference for Binary Message Formats,https://www.ndss-symposium.org/wp-content/uploads/2023-131-paper.pdf
+BlockScope: Detecting and Investigating Propagated Vulnerabilities in Forked Blockchain Projects,https://www.ndss-symposium.org/wp-content/uploads/2023-222-paper.pdf
+Breaking and Fixing Virtual Channels: Domino Attack and Donner,https://www.ndss-symposium.org/wp-content/uploads/2023-370-paper.pdf
+Brokenwire: Wireless Disruption of CCS Electric Vehicle Charging,https://www.ndss-symposium.org/wp-content/uploads/2023-251-paper.pdf
+Browser Permission Mechanisms Demystified,https://www.ndss-symposium.org/wp-content/uploads/2023-109-paper.pdf
+ChargePrint: A Framework for Internet-Scale Discovery and Security Analysis of EV Charging Management Systems,https://www.ndss-symposium.org/wp-content/uploads/2023-84-paper.pdf
+CHKPLUG: Checking GDPR Compliance of WordPress Plugins via Cross-language Code Property Graph,https://www.ndss-symposium.org/wp-content/uploads/2023-610-paper.pdf
+Copy-on-Flip: Hardening ECC Memory Against Rowhammer Attacks,https://www.ndss-symposium.org/wp-content/uploads/2023-337-paper.pdf
+Cryptographic Oracle-based Conditional Payments,https://www.ndss-symposium.org/wp-content/uploads/2023-24-paper.pdf
+DARWIN: Survival of the Fittest Fuzzing Mutators,https://www.ndss-symposium.org/wp-content/uploads/2023-159-paper.pdf
+Detecting Unknown Encrypted Malicious Traffic in Real Time via Flow Interaction Graph Analysis,https://www.ndss-symposium.org/wp-content/uploads/2023-80-paper.pdf
+DiffCSP: Finding Browser Bugs in Content Security Policy Enforcement through Differential Testing,https://www.ndss-symposium.org/wp-content/uploads/2023-200-paper.pdf
+Do Not Give a Dog Bread Every Time He Wags His Tail: Stealing Passwords through Content Queries (CONQUER) Attacks,https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_f5_paper.pdf
+DOITRUST: Dissecting On-chain Compromised Internet Domains via Graph Learning,https://www.ndss-symposium.org/wp-content/uploads/2023-322-paper.pdf
+Double and Nothing: Understanding and Detecting Cryptocurrency Giveaway Scams,https://www.ndss-symposium.org/wp-content/uploads/2023-584-paper.pdf
+Drone Security and the Mysterious Case of DJI’s DroneID,https://www.ndss-symposium.org/wp-content/uploads/2023-217-paper.pdf
+EdgeTDC: On the Security of Time Difference of Arrival Measurements in CAN Bus Systems,https://www.ndss-symposium.org/wp-content/uploads/2023-271-paper.pdf
+Efficient Dynamic Proof of Retrievability for Cold Storage,https://www.ndss-symposium.org/wp-content/uploads/2023-307-paper.pdf
+Evasion Attacks and Defenses on Smart Home Physical Event Verification,https://www.ndss-symposium.org/wp-content/uploads/2023-70-paper.pdf
+Extrapolating Formal Analysis to Uncover Attacks in Bluetooth Passkey Entry Pairing,https://www.ndss-symposium.org/wp-content/uploads/2023-119-paper.pdf
+Faster Secure Comparisons with Offline Phase for Efficient Private Set Intersection,https://www.ndss-symposium.org/wp-content/uploads/2023-198-paper.pdf
+Fine-Grained Trackability in Protocol Executions,https://www.ndss-symposium.org/wp-content/uploads/2023-289-paper.pdf
+Focusing on Pinocchio’s Nose: A Gradients Scrutinizer to Thwart Split-Learning Hijacking Attacks Using Intrinsic Attributes,https://www.ndss-symposium.org/wp-content/uploads/2023-874-paper.pdf
+Folk Models of Misinformation on Social Media,https://www.ndss-symposium.org/wp-content/uploads/2023-293-paper.pdf
+Fusion: Efficient and Secure Inference Resilient to Malicious Servers,https://www.ndss-symposium.org/wp-content/uploads/2023-199-paper.pdf
+FUZZILLI: Fuzzing for JavaScript JIT Compiler Vulnerabilities,https://www.ndss-symposium.org/wp-content/uploads/2023-290-paper.pdf
+Ghost Domain Reloaded: Vulnerable Links in Domain Name Delegation and Revocation,https://www.ndss-symposium.org/wp-content/uploads/2023-5-paper.pdf
+He-HTLC: Revisiting Incentives in HTLC,https://www.ndss-symposium.org/wp-content/uploads/2023-775-paper.pdf
+HeteroScore: Evaluating and Mitigating Cloud Security Threats Brought by Heterogeneity,https://www.ndss-symposium.org/wp-content/uploads/2023-996-paper.pdf
+Him of Many Faces: Characterizing Billion-scale Adversarial and Benign Browser Fingerprints on Commercial Websites,https://www.ndss-symposium.org/wp-content/uploads/2023-394-paper.pdf
+Hope of Delivery: Extracting User Locations From Mobile Instant Messengers,https://www.ndss-symposium.org/wp-content/uploads/2023-188-paper.pdf
+How to Count Bots in Longitudinal Datasets of IP Addresses,https://www.ndss-symposium.org/wp-content/uploads/2023-2-paper.pdf
+I Still Know What You Watched Last Sunday: Privacy of the HbbTV Protocol in the European Smart TV Landscape,https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_f102_paper.pdf
+InfoMasker: Preventing Eavesdropping Using Phoneme-Based Noise,https://www.ndss-symposium.org/wp-content/uploads/2023-457-paper.pdf
+Let Me Unwind That For You: Exceptions to Backward-Edge Protection,https://www.ndss-symposium.org/wp-content/uploads/2023-295-paper.pdf
+LOKI: State-Aware Fuzzing Framework for the Implementation of Blockchain Consensus Protocols,https://www.ndss-symposium.org/wp-content/uploads/2023-78-paper.pdf
+Machine Unlearning of Features and Labels,https://www.ndss-symposium.org/wp-content/uploads/2023-87-paper.pdf
+MetaWave: Attacking mmWave Sensing with Meta-material-enhanced Tags,https://www.ndss-symposium.org/wp-content/uploads/2023-348-paper.pdf
+MyTEE: Own the Trusted Execution Environment on Embedded Devices,https://www.ndss-symposium.org/wp-content/uploads/2023-41-paper.pdf
+Navigating Murky Waters: Automated Browser Feature Testing for Uncovering Tracking Vectors,https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_f72_paper.pdf
+No Grammar, No Problem: Towards Fuzzing the Linux Kernel without System-Call Descriptions,https://www.ndss-symposium.org/wp-content/uploads/2023-688-paper.pdf
+OBI: a multi-path oblivious RAM for forward-and-backward-secure searchable encryption,https://www.ndss-symposium.org/wp-content/uploads/2023-423-paper.pdf
+OBSan: An Out-Of-Bound Sanitizer to Harden DNN Executables,https://www.ndss-symposium.org/wp-content/uploads/2023-103-paper.pdf
+On the Anonymity of Peer-To-Peer Network Anonymity Schemes Used by Cryptocurrencies,https://www.ndss-symposium.org/wp-content/uploads/2023-241-paper.pdf
+OptRand: Optimistically Responsive Reconfigurable Distributed Randomness,https://www.ndss-symposium.org/wp-content/uploads/2023-832-paper.pdf
+Parakeet: Practical Key Transparency for End-to-End Encrypted Messaging,https://www.ndss-symposium.org/wp-content/uploads/2023-545-paper.pdf
+Paralyzing Drones via EMI Signal Injection on Sensory Communication Channels,https://www.ndss-symposium.org/wp-content/uploads/2023-616-paper.pdf
+Partitioning Ethereum without Eclipsing It,https://www.ndss-symposium.org/wp-content/uploads/2023-465-paper.pdf
+POSE: Practical Off-chain Smart Contract Execution,https://www.ndss-symposium.org/wp-content/uploads/2023-118-paper.pdf
+Post-GDPR Threat Hunting on Android Phones: Dissecting OS-level Safeguards of User-unresettable Identifiers,https://www.ndss-symposium.org/wp-content/uploads/2023-176-paper.pdf
+PPA: Preference Profiling Attack Against Federated Learning,https://www.ndss-symposium.org/wp-content/uploads/2023-171-paper.pdf
+Preventing SIM Box Fraud Using Device Model Fingerprinting,https://www.ndss-symposium.org/wp-content/uploads/2023-416-paper.pdf
+Privacy-Preserving Database Fingerprinting,https://www.ndss-symposium.org/wp-content/uploads/2023-693-paper.pdf
+Private Certifier Intersection,https://www.ndss-symposium.org/wp-content/uploads/2023-563-paper.pdf
+ProbFlow : Using Probabilistic Programming in Anonymous Communication Networks,https://www.ndss-symposium.org/wp-content/uploads/2023-140-paper.pdf
+QUICforge: Client-side Request Forgery in QUIC,https://www.ndss-symposium.org/wp-content/uploads/2023-72-paper.pdf
+RAI2: Responsible Identity Audit Governing the Artificial Intelligence,https://www.ndss-symposium.org/wp-content/uploads/2023-1012-paper.pdf
+REaaS: Enabling Adversarially Robust Downstream Classifiers via Robust Encoder as a Service,https://www.ndss-symposium.org/wp-content/uploads/2023-444-paper.pdf
+Real Threshold ECDSA,https://www.ndss-symposium.org/wp-content/uploads/2023-817-paper.pdf
+REDsec: Running Encrypted Discretized Neural Networks in Seconds,https://www.ndss-symposium.org/wp-content/uploads/2023-34-paper.pdf
+ReScan: A Middleware Framework for Realistic and Robust Black-box Web Application Scanning,https://www.ndss-symposium.org/wp-content/uploads/2023-169-paper.pdf
+RoVISQ: Reduction of Video Service Quality via Adversarial Attacks on Deep Learning-based Video Compression,https://www.ndss-symposium.org/wp-content/uploads/2023-165-paper.pdf
+RR: A Fault Model for Efficient TEE Replication,https://www.ndss-symposium.org/wp-content/uploads/2023-1-paper.pdf
+Securing Federated Sensitive Topic Classification against Poisoning Attacks,https://www.ndss-symposium.org/wp-content/uploads/2023-112-paper.pdf
+Smarter Contracts: Detecting Vulnerabilities in Smart Contracts with Deep Transfer Learning,https://www.ndss-symposium.org/wp-content/uploads/2023-263-paper.pdf
+Sometimes, You Aren’t What You Do: Mimicry Attacks against Provenance Graph Host Intrusion Detection Systems,https://www.ndss-symposium.org/wp-content/uploads/2023-207-paper.pdf
+SoundLock: A Novel User Authentication Scheme for VR Devices Using Auditory-Pupillary Response,https://www.ndss-symposium.org/wp-content/uploads/2023-298-paper.pdf
+StealthyIMU: Stealing Permission-protected Private Information From Smartphone Voice Assistant Using Zero-Permission Sensors,https://www.ndss-symposium.org/wp-content/uploads/2023-77-paper.pdf
+SynthDB: Synthesizing Database via Program Analysis for Security Testing of Web Applications,https://www.ndss-symposium.org/wp-content/uploads/2023-632-paper.pdf
+Tactics, Threats & Targets: Modeling Disinformation and its Mitigation,https://www.ndss-symposium.org/wp-content/uploads/2023-657-paper.pdf
+The “Beatrix” Resurrections: Robust Backdoor Detection via Gram Matrices,https://www.ndss-symposium.org/wp-content/uploads/2023-69-paper.pdf
+The Power of Bamboo: On the Post-Compromise Security for Searchable Symmetric Encryption,https://www.ndss-symposium.org/wp-content/uploads/2023-725-paper.pdf
+Thwarting Smartphone SMS Attacks at the Radio Interface Layer,https://www.ndss-symposium.org/wp-content/uploads/2023-432-paper.pdf
+Towards Automatic and Precise Heap Layout Manipulation for General-Purpose Programs,https://www.ndss-symposium.org/wp-content/uploads/2023-232-paper.pdf
+Trellis: Robust and Scalable Metadata-private Anonymous Broadcast,https://www.ndss-symposium.org/wp-content/uploads/2023-88-paper.pdf
+Un-Rocking Drones: Foundations of Acoustic Injection Attacks and Recovery Thereof,https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_f112_paper.pdf
+VICEROY: GDPR-/CCPA-compliant Enforcement of Verifiable Accountless Consumer Requests,https://www.ndss-symposium.org/wp-content/uploads/2023-74-paper.pdf
+VulHawk: Cross-architecture Vulnerability Detection with Entropy-based Binary Code Search,https://www.ndss-symposium.org/wp-content/uploads/2023-415-paper.pdf
+Your Router is My Prober: Measuring IPv6 Networks via ICMP Rate Limiting Side Channels,https://www.ndss-symposium.org/wp-content/uploads/2023-49-paper.pdf
